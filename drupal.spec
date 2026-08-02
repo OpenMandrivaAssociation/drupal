@@ -1,6 +1,6 @@
 Name:           drupal
-Version:        7.14
-Release:        3
+Version:        11.4.4
+Release:        1
 Source0:        http://ftp.osuosl.org/pub/drupal/files/projects/%{name}-%{version}.tar.gz
 Patch0:		drupal-7.2-baseurl.patch
 Summary:        Open source content management platform
@@ -68,8 +68,8 @@ This package provides virtual requries of using sqlite as storage backend
 for drupal.
 
 %prep
-%setup -q 
-%patch0 -p0
+%setup -q
+%patch -P0 -p0
 
 %install
 %{__mkdir_p} %{buildroot}%{_var}/www/drupal
